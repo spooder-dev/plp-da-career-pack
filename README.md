@@ -60,3 +60,5 @@ Pinned repositories:
 3. https://github.com/spooder-dev/plp-da-a2-rainfall-advisory
 
 ---
+## LinkedIn
+https://ke.linkedin.com/in/tiffany-kariuki-6b0076241
