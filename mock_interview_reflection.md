@@ -2,32 +2,50 @@
 
 ## Interview Details
 
-Date:
-12 December 2026
+**Interviewer:** Peer mentor / colleague
 
-Interviewer:
-Peer mentor / colleague
+**Duration:** 20 minutes
 
-Duration:
-20 minutes
+**Date:** December 2026
 
 
-## What Went Well
+---
 
-- I was able to explain my healthcare analytics project clearly.
-- I demonstrated understanding of Python, SQL and data cleaning concepts.
-- I connected technical decisions to stakeholder needs.
+# What Went Well
 
+The mock interview helped me practise explaining my technical skills and project experience in a structured way.
 
-## Areas For Improvement
+I was able to clearly explain my healthcare analytics capstone, including the data cleaning process, SQL analysis, visualisations, and statistical testing.
 
-- I need to improve confidence when answering unfamiliar technical questions.
-- I need to structure responses more clearly using examples.
+I also demonstrated how my previous experience in quality assurance and technical support connects with data analytics through attention to detail, problem-solving, and validating information.
 
 
-## Practice Plan
+---
 
-1. Complete weekly SQL practice exercises.
-2. Practise explaining projects using the STAR method.
-3. Conduct additional mock interviews.
-4. Improve technical explanations by teaching concepts aloud.
+# Areas for Improvement
+
+One area I would like to improve is answering technical questions more confidently and concisely.
+
+Sometimes I spend too much time thinking through my answer before responding. I would like to become faster at explaining technical concepts while still providing accurate information.
+
+I also want to improve my ability to explain analytical decisions from a business perspective rather than focusing only on technical details.
+
+
+---
+
+# Practice Plan
+
+To continue improving, I will:
+
+1. Practise answering common data analytics interview questions weekly.
+2. Continue improving SQL skills through practical projects and exercises.
+3. Practise explaining my projects using the STAR method.
+4. Record myself answering technical questions to improve clarity and confidence.
+5. Continue building analytics projects to strengthen my portfolio.
+
+
+---
+
+# Key Takeaway
+
+The mock interview showed that I have a strong technical foundation, but I can improve my communication by structuring my answers more clearly and confidently.
