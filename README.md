@@ -41,11 +41,11 @@ Key skills demonstrated:
 
 My PLP Data Analytics projects:
 
-- Assignment 1: https://github.com/spooder-dev/plp-da-a1-gikomba-stall-analysis.git
-- Assignment 2: https://github.com/spooder-dev/plp-da-a2-rainfall-advisory.git
-- Assignment 3: https://github.com/spooder-dev/plp-da-a3-duka-sales-and-agent-cleanup.git
-- Assignment 4: https://github.com/spooder-dev/plp-da-a4-student-eda-and-board-report.git
-- Assignment 5: https://github.com/spooder-dev/plp-da-a7-pesapap-growth-analytics.git
+- Assignment 1: https://github.com/spooder-dev/plp-da-a1-gikomba-stall-analysis
+- Assignment 2: https://github.com/spooder-dev/plp-da-a2-rainfall-advisory
+- Assignment 3: https://github.com/spooder-dev/plp-da-a3-duka-sales-and-agent-cleanup
+- Assignment 4: https://github.com/spooder-dev/plp-da-a4-student-eda-and-board-report
+- Assignment 5: https://github.com/spooder-dev/plp-da-a7-pesapap-growth-analytics
 
 ---
 
@@ -55,8 +55,8 @@ https://github.com/spooder-dev
 
 Pinned repositories:
 
-1. https://github.com/spooder-dev/plp-capstone--data-analysis---Tiffany-Kariuki-.git
-2. https://github.com/spooder-dev/plp-da-a1-gikomba-stall-analysis.git
-3. https://github.com/spooder-dev/plp-da-a2-rainfall-advisory.git
+1. https://github.com/spooder-dev/plp-capstone--data-analysis---Tiffany-Kariuki-
+2. https://github.com/spooder-dev/plp-da-a1-gikomba-stall-analysis
+3. https://github.com/spooder-dev/plp-da-a2-rainfall-advisory
 
 ---
