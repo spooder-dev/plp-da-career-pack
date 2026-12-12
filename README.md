@@ -60,7 +60,3 @@ Pinned repositories:
 3. https://github.com/spooder-dev/plp-da-a2-rainfall-advisory.git
 
 ---
-
-
-GitHub:
-YOUR_GITHUB
